@@ -1,5 +1,9 @@
 {
   "version": "1.02",
   "url": "https://raw.githubusercontent.com/SeptianaZie/cybertheme-ota/main/luci-theme-cyber_1.02_all.ipk",
-  "changelog": "- Ikon Settings diubah menjadi Update OTA\n- Perbaikan minor lainnya"
+  "changelog": [
+    "Ikon Settings diubah menjadi Update OTA",
+    "Tampilan pop-up OTA dengan ikon SVG lengkap",
+    "Dukungan daftar pembaruan multi-baris"
+  ]
 }
