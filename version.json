@@ -1,10 +1,10 @@
 {
-  "version": "1.06",
-  "url": "https://raw.githubusercontent.com/SeptianaZie/cybertheme-ota/main/luci-theme-cyber_1.06_all.ipk",
+  "version": "1.07",
+  "url": "https://raw.githubusercontent.com/SeptianaZie/cybertheme-ota/main/luci-theme-cyber_1.07_all.ipk",
   "changelog": [
-    "Tambah tab Pengaturan SIM di panel Smart WAN dengan gaya dan ikon SVG Cyber.",
-    "Tampilan dan aksi Smart WAN Watchdog tetap seperti versi 1.05.",
-    "Mode jaringan, mode SA/NSA, dan APN data memakai API Fibocom dengan sesi admin LuCI.",
-    "Terapkan perubahan secara terpisah dengan konfirmasi dan baca ulang status."
+    "Pengaturan SIM memakai sesi admin dari rute LuCI dan API resmi firmware Fibocom.",
+    "Tambah profil APN tersimpan: simpan, edit, hapus dan isi form tanpa mengubah APN aktif.",
+    "Mode jaringan, SA/NSA, serta APN aktif diterapkan hanya setelah konfirmasi.",
+    "Tampilan dan kontrol Smart WAN Watchdog dipertahankan."
   ]
 }
