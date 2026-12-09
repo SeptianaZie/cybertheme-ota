@@ -1,6 +1,6 @@
 {
   "version": "1.04",
-  "url": "https://raw.githubusercontent.com/SeptianaZie/cybertheme-ota/main/luci-theme-cyber_1.03_all.ipk",
+  "url": "https://raw.githubusercontent.com/SeptianaZie/cybertheme-ota/main/luci-theme-cyber_1.04_all.ipk",
   "changelog": [
     "Gabung Access Control, Timer & Quota dengan Modem Control FG360 (4 tab SVG)",
     "Tambah Band Lock (4G LTE B1-B43 & 5G NR n1-n79) dan AT Console via cyber-modem",
