@@ -1,11 +1,11 @@
 {
-  "version": "1.05",
-  "url": "https://raw.githubusercontent.com/SeptianaZie/cybertheme-ota/main/luci-theme-cyber_1.05_all.ipk",
+  "version": "1.06",
+  "url": "https://raw.githubusercontent.com/SeptianaZie/cybertheme-ota/main/luci-theme-cyber_1.06_all.ipk",
   "changelog": [
-    "Gabung Access Control, Timer & Quota dengan Modem Control FG360 (5 tab SVG)",
-    "Tambah Band Lock (4G LTE B1-B43 & 5G NR n1-n79) dan AT Console via cyber-modem",
-    "Tambah Cell Lock dengan deteksi Cell Terjangkau (Serving, Neighbor, CA/SCC) tanpa duplikat",
-    "Tab Device Identity.Pembacaan dan Ganti IMEI dari firmware bawaan Formulir 15 digit",
+  "Panel jaringan tiga tab: Smart WAN, APN, serta LAN & DHCP.",
+    "Tambah pengaturan APN dan LAN langsung dari panel Cyber.",
+    "Pisahkan APN aktif dari APN tersimpan.",
+    "Ganti ikon header dengan menara sinyal dan ringkas tampilan LAN.",
     "Fix Bug Minor lainnya"
   ]
 }
