@@ -1,9 +1,12 @@
 {
-  "version": "1.02",
-  "url": "https://raw.githubusercontent.com/SeptianaZie/cybertheme-ota/main/luci-theme-cyber_1.02_all.ipk",
+  "version": "1.03",
+  "url": "https://raw.githubusercontent.com/SeptianaZie/cybertheme-ota/main/luci-theme-cyber_1.03_all.ipk",
   "changelog": [
-    "Ikon Settings diubah menjadi Update OTA",
-    "Tampilan pop-up OTA dengan ikon SVG lengkap",
-    "Dukungan daftar pembaruan multi-baris"
+    "Gabung Access Control, Timer & Quota dengan Modem Control FG360 (4 tab SVG)",
+    "Tambah Band Lock (4G LTE B1-B43 & 5G NR n1-n79) dan AT Console via cyber-modem",
+    "Tambah Cell Lock dengan deteksi Cell Terjangkau (Serving, Neighbor, CA/SCC) tanpa duplikat",
+    "Perbaiki info Port LAN di Tab 1, ukuran dropdown mobile, dan keterangan 5G NSA / Permanen",
+    "Hapus efek blur pada popup CyberSMS Center & Update OTA agar bening seragam",
+    "Perbaiki decoder PDU SMS (cyber_sms_pdu.lua) & tombol Update OTA di header"
   ]
 }
