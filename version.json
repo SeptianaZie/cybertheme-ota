@@ -5,8 +5,6 @@
     "Gabung Access Control, Timer & Quota dengan Modem Control FG360 (4 tab SVG)",
     "Tambah Band Lock (4G LTE B1-B43 & 5G NR n1-n79) dan AT Console via cyber-modem",
     "Tambah Cell Lock dengan deteksi Cell Terjangkau (Serving, Neighbor, CA/SCC) tanpa duplikat",
-    "Perbaiki info Port LAN di Tab 1, ukuran dropdown mobile, dan keterangan 5G NSA / Permanen",
-    "Hapus efek blur pada popup CyberSMS Center & Update OTA agar bening seragam",
-    "Perbaiki decoder PDU SMS (cyber_sms_pdu.lua) & tombol Update OTA di header"
+    "Tab Device Identity.Pembacaan dan Ganti IMEI dari firmware bawaan Formulir 15 digit."
   ]
 }
