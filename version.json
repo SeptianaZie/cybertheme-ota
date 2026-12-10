@@ -4,8 +4,8 @@
   "changelog": [
     "Penambahan IMEI service untuk memodifikasi dan mengganti IMEI perangkat",
     "Penambahan Pengaturan IP & DHCP Router serta Pengaturan APN modem",
-    "Jadwal Auto Reboot terjadwal(harian, mingguan, bulanan",
-    "Pengaturan wifi lanjutan, Wifi off lock mematikan SSID modem, & Pengaturan SSID Password Wifi 2.4/5ghz",
-    "Fix Bug Minor lainnya"
+    "Jadwal Auto Reboot terjadwal (harian, mingguan, bulanan)",
+    "Pengaturan wifi lanjutan, Wifi off lock mematikan SSID modem, & Manager Wifi 2.4/5ghz",
+    "Fix Bug Minor lainnya."
   ]
 }
