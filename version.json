@@ -2,7 +2,7 @@
   "version": "1.08",
   "url": "https://raw.githubusercontent.com/SeptianaZie/cybertheme-ota/main/luci-theme-cyber_1.08_all.ipk",
   "changelog": [
-    "Penambahan IMEI service untuk memodifikasi dan mengganti imei",
+    "Penambahan IMEI service untuk memodifikasi dan mengganti IMEI perangkat",
     "Penambahan Pengaturan IP & DHCP Router serta Pengaturan APN modem",
     "Jadwal Auto Reboot terjadwal(harian, mingguan, bulanan",
     "Pengaturan wifi lanjutan, Wifi off lock mematikan SSID modem, & Pengaturan SSID Password Wifi 2.4/5ghz",
